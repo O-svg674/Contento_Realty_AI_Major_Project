@@ -1,0 +1,13 @@
+ProfitPulse AI - local verification (2026-11-22)
+
+- Python syntax: python -m compileall -q src app.py scripts (PASS)
+- Automated tests: python -m pytest tests -q (16 passed)
+- Headless end-to-end smoke: python scripts/smoke_check.py (PASS)
+- Sample receipts: INR 20,000,000; expenses INR 2,750,000; estimated surplus INR 17,250,000.
+- PDF report generated and visually checked using the PDF rendering workflow.
+- Excel workbook generated with artifact_tool and imported/checked for correct calculated formulas.
+- Original Power BI file and screenshots preserved in original/.
+
+LIMITATION: Streamlit was not installed in this isolated validation environment, and external pip installation was blocked by DNS. The interactive browser UI was therefore not runtime-tested here. Install requirements and test the app pages on the target Windows machine before final academic submission.
+
+All demo records are synthetic, NOT company-provided source transactions.

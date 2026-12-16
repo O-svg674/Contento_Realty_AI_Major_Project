@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+# Demo DB is provided intentionally. For private data, use a different path.

@@ -1,0 +1,8 @@
+.venv
+__pycache__
+.pytest_cache
+.env
+.git
+*.pyc
+sample_outputs
+original/screenshots
